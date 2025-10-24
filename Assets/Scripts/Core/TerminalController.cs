@@ -1,8 +1,5 @@
 using UnityEngine;
 
-// Asegúrate de que IInteractable ya exista en tu proyecto:
-// public interface IInteractable { void Interact(); }
-
 public class TerminalController : MonoBehaviour, IInteractable
 {
     // Haz público para arrastrar la Point Light desde el Inspector
